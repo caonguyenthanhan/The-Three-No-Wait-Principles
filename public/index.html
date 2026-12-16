@@ -4,12 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#191a19">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23191a19'/%3E%3Ccircle cx='18' cy='32' r='7' fill='%23a7332d'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23e9ddad'/%3E%3Ccircle cx='46' cy='32' r='7' fill='%2328704a'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/philosopher-bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/fonts/cabin-regular.woff" as="font" type="font/woff" crossorigin>
 <title>Tam Bất Hầu</title>
 <style>
-:root{color-scheme:dark;font:17px system-ui,sans-serif;background:#191a19;color:#f5f1e7}
+@font-face{font-family:'Philosopher';src:url('/fonts/philosopher-bold.woff') format('woff');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Cabin';src:url('/fonts/cabin-regular.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Cabin';src:url('/fonts/cabin-bold.woff') format('woff');font-weight:700;font-style:normal;font-display:swap}
+:root{color-scheme:dark;font:17px 'Cabin',system-ui,-apple-system,sans-serif;background:#191a19;color:#f5f1e7}
 *{box-sizing:border-box}body{margin:0}main{max-width:900px;margin:auto;padding:clamp(18px,6vw,60px)}
 header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #56564f;gap:12px}
-h1{font:clamp(1.8rem,5vw,3.2rem) Georgia,serif;margin:0 0 16px}h2{margin-top:32px}
+h1{font:700 clamp(1.9rem,5vw,3.3rem)/1.15 'Philosopher',Georgia,serif;letter-spacing:.01em;margin:0 0 16px}h2{margin-top:32px;font-weight:700}
 p{line-height:1.5;color:#d0cec4}.tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(4px,1.2vw,12px);margin:22px 0}
 button{font:inherit;color:inherit;background:#32342f;border:1px solid #77796b;border-radius:7px;padding:12px;cursor:pointer}
 button:disabled{opacity:.55;cursor:default}button:focus-visible{outline:3px solid #fff7db;outline-offset:3px}
