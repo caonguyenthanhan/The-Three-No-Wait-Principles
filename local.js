@@ -2,7 +2,7 @@ import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { createHandler } from './api/match.js';
 
-const api = createHandler(!process.env.UPSTASH_REDIS_REST_URL);
+const api = createHandler(!(process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL));
 const assets = { '/':'index.html', '/client.js':'client.js' };
 createServer(async (req,res) => {
   try {
