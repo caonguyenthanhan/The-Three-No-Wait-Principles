@@ -1,0 +1,13 @@
+# Dependencies & Vercel
+node_modules/
+.vercel/
+.env
+.env.*
+
+# Duplicate archive & local context pipeline outputs
+Tam-Bat-Hau-MVP.zip
+Archived/
+tree_scan_result.json
+tree_scan_result.txt
+classify_result.json
+repomix-context.xml

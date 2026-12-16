@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#191a19">
+<title>Tam Bất Hầu</title>
+<style>
+:root{color-scheme:dark;font:17px system-ui,sans-serif;background:#191a19;color:#f5f1e7}
+*{box-sizing:border-box}body{margin:0}main{max-width:900px;margin:auto;padding:clamp(18px,6vw,60px)}
+header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #56564f;gap:12px}
+h1{font:clamp(1.8rem,5vw,3.2rem) Georgia,serif;margin:0 0 16px}h2{margin-top:32px}
+p{line-height:1.5;color:#d0cec4}.tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(4px,1.2vw,12px);margin:22px 0}
+button{font:inherit;color:inherit;background:#32342f;border:1px solid #77796b;border-radius:7px;padding:12px;cursor:pointer}
+button:disabled{opacity:.55;cursor:default}button:focus-visible{outline:3px solid #fff7db;outline-offset:3px}
+.tile{min-width:0;padding:6px 0;aspect-ratio:.73;background:var(--tile,#353632);font-weight:700;text-shadow:0 1px 6px #000;color:white}
+.chosen{outline:3px solid #f9f2d9;outline-offset:2px}.primary{background:#e9ddad;color:#202117;font-weight:700}
+.clock{font-variant-numeric:tabular-nums}.note{min-height:1.5em;margin-top:18px}.mono{filter:grayscale(1)}
+</style>
+<script type="module" src="/client.js"></script>
+</head>
+<body><main id="main">
+<header><h1>Tam Bất Hầu</h1><span class="clock" id="clock"></span></header>
+<section id="screen"></section><p class="note" id="status" role="status"></p>
+</main></body></html>
